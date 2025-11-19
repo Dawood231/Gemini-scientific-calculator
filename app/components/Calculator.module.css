@@ -1,0 +1,77 @@
+.calculator {
+  width: 400px;
+  margin: 50px auto;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #1a1a1a;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.display {
+  background-color: #222;
+  color: #fff;
+  font-size: 2.5em;
+  padding: 20px;
+  text-align: right;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.buttons button {
+  padding: 20px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #333;
+  color: #fff;
+  transition: background-color 0.2s;
+}
+
+.buttons button:hover {
+  background-color: #444;
+}
+
+.buttons button:active {
+  background-color: #555;
+}
+
+.buttons button.spanTwo {
+  grid-column: span 2;
+}
+
+/* Operator buttons */
+.buttons button:nth-child(11),
+.buttons button:nth-child(12),
+.buttons button:nth-child(16),
+.buttons button:nth-child(20) {
+  background-color: #ff9500;
+  color: #fff;
+}
+
+/* Scientific function buttons */
+.buttons button:nth-child(-n+8) {
+  background-color: #4a4a4a;
+}
+
+/* AC and C buttons */
+.buttons button:nth-child(9),
+.buttons button:nth-child(10) {
+  background-color: #6f6f6f;
+}
+
+/* Equals button */
+.buttons button:nth-child(24) {
+    background-color: #ff9500;
+    color: #fff;
+}
